@@ -1,7 +1,8 @@
 
   # Prototipo de Aplicación Móvil
 
-  This is a code bundle for Prototipo de Aplicación Móvil. The original project is available at https://www.figma.com/design/Y0xguHuSgHyAndy7G0sPMx/Prototipo-de-Aplicaci%C3%B3n-M%C3%B3vil.
+  This is a code bundle for Prototipo de Aplicación Móvil. The original project is available at
+  https://cactus-ide-91740600.figma.site
 
   ## Running the code
 
